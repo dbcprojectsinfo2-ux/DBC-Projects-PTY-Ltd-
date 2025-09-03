@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Business — Affordable, Fast & Reliable</title>
+  <meta name="description" content="Simple, fast one‑page website for a small business. Replace the text with your details and publish for free." />
+  <meta name="theme-color" content="#0ea5e9" />
+  <meta property="og:title" content="Your Business — Affordable, Fast & Reliable" />
+  <meta property="og:description" content="We deliver quality work at great prices. Get a free quote today." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="" />
+  <style>
+    :root{
+      --bg: #0b1020; /* deep navy */
+      --card: #0f172a; /* slate 900 */
+      --muted: #94a3b8; /* slate 400 */
+      --text: #e2e8f0; /* slate 200 */
+      --brand: #0ea5e9; /* sky 500 */
+      --brand-2: #22c55e; /* green 500 */
+      --ring: rgba(14,165,233,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 600px at 80% -10%, rgba(34,197,94,.15), transparent 50%), radial-gradient(900px 500px at 10% -20%, rgba(14,165,233,.18), transparent 55%), var(--bg); color:var(--text); font: 16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin-inline:auto;padding:24px}
+    header{position:sticky;top:0;backdrop-filter:saturate(130%) blur(10px); background:rgba(11,16,32,.7); border-bottom:1px solid rgba(148,163,184,.15); z-index:50}
+    nav{display:flex;gap:18px;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:10px;align-items:center;font-weight:700;letter-spacing:.3px}
+    .logo{width:36px;height:36px;border-radius:10px;background:conic-gradient(from 210deg, var(--brand), var(--brand-2)); display:grid;place-items:center;box-shadow:0 10px 30px rgba(14,165,233,.25)}
+    .logo svg{filter:drop-shadow(0 6px 10px rgba(34,197,94,.15))}
+    .links a{opacity:.85}
+    .links a:hover{opacity:1}
+    .btn{display:inline-grid;place-items:center;padding:12px 18px;border-radius:14px;font-weight:600;border:1px solid rgba(148,163,184,.25); background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01)); box-shadow:0 8px 20px rgba(2,6,23,.35); cursor:pointer}
+    .btn.primary{background:linear-gradient(180deg, rgba(14,165,233,.95), rgba(14,165,233,.8)); border-color:rgba(14,165,233,.5); color:#00131a}
+    .btn.whatsapp{background:linear-gradient(180deg, rgba(34,197,94,.95), rgba(34,197,94,.85)); border-color:rgba(34,197,94,.5); color:#02140a}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center;padding:46px 24px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border:1px solid rgba(148,163,184,.18); border-radius:20px; padding:22px; box-shadow:0 10px 30px rgba(2,6,23,.5)}
+    h1{font-size: clamp(28px, 3.2vw + 8px, 54px); line-height:1.05; margin:10px 0 12px}
+    h2{font-size: clamp(22px, 2.2vw + 6px, 36px); line-height:1.1; margin:0 0 10px}
+    p.lead{font-size: clamp(16px, 1.1vw + 10px, 20px); color: var(--muted)}
+    .badges{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+    .badge{border:1px solid rgba(148,163,184,.25);padding:8px 12px;border-radius:999px;font-weight:600; font-size:14px; background:rgba(255,255,255,.03)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service{display:flex;gap:12px}
+    .service .icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(148,163,184,.08);border:1px solid rgba(148,163,184,.2)}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+    .kpi{padding:16px;border-radius:16px;border:1px dashed rgba(148,163,184,.3); text-align:center}
+    .kpi b{font-size:24px; display:block}
+    .wrap{padding:14px 0}
+    .section{padding:40px 0}
+    .pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .price-card{padding:22px;border-radius:20px;border:1px solid rgba(148,163,184,.2); background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.015))}
+    .price{font-size:34px;font-weight:800}
+    .gallery{display:grid;grid-template-columns:repeat(6, 1fr); gap:10px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:12px;border:1px solid rgba(148,163,184,.2)}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    form input, form textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(148,163,184,.25);background:rgba(2,6,23,.4);color:var(--text); outline:none}
+    form input:focus, form textarea:focus{box-shadow:0 0 0 6px var(--ring)}
+    footer{padding:28px 0;color:var(--muted);border-top:1px solid rgba(148,163,184,.15)}
+    .tiny{font-size:12px;color:var(--muted)}
+    @media (max-width: 900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr 1fr}
+      .pricing{grid-template-columns:1fr}
+      .kpis{grid-template-columns:1fr 1fr}
+      .contact{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="Main">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 12L10 18L20 6" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <span>Your Business</span>
+        </div>
+        <div class="links" role="navigation">
+          <a href="#services">Services</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="cta">
+          <a class="btn" href="tel:+27000000000">Call</a>
+          <a class="btn primary" href="#contact">Get a Quote</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <div class="badge" style="display:inline-block">⭐ Trusted • Fast turnaround</div>
+        <h1>Quality work. Fair price. <span style="color:var(--brand)">Free quotes today.</span></h1>
+        <p class="lead">Short intro about what you do. Example: “Professional roof waterproofing, painting, and small building projects across Gauteng.” Replace this with your niche.</p>
+        <div class="badges">
+          <span class="badge">10‑year guarantee</span>
+          <span class="badge">Owner‑operated</span>
+          <span class="badge">Insured</span>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:8px">
+          <a class="btn primary" href="#contact">Request a Quote</a>
+          <a class="btn whatsapp" href="https://wa.me/27000000000?text=Hi%20there!%20Please%20send%20me%20a%20quote." target="_blank" rel="noreferrer">WhatsApp</a>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><b>500+</b> Projects</div>
+          <div class="kpi"><b>4.9★</b> Reviews</div>
+          <div class="kpi"><b>48h</b> Quotes</div>
+          <div class="kpi"><b>10yr</b> Guarantee</div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Running a Special</h2>
+        <p class="lead">Roof waterproofing from <b>R55/m²</b> (tile or metal). Includes pressure wash, waterproofing topcoat + deluxe roof guard. <b>10‑year guarantee.</b></p>
+        <ul>
+          <li>• Free on‑site assessment</li>
+          <li>• Fast turnaround</li>
+          <li>• No call‑out fee</li>
+        </ul>
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn primary" href="#contact">Book Inspection</a>
+          <a class="btn" href="#pricing">See Pricing</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section container">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="card service">
+          <div class="icon" aria-hidden="true">🏠</div>
+          <div>
+            <b>Roof Waterproofing</b>
+            <p class="tiny">Tile & metal roofs • Pressure wash • Topcoat • Deluxe roof guard</p>
+          </div>
+        </div>
+        <div class="card service">
+          <div class="icon" aria-hidden="true">🎨</div>
+          <div>
+            <b>Interior & Exterior Painting</b>
+            <p class="tiny">Crack repair • Primer • Durable finishes</p>
+          </div>
+        </div>
+        <div class="card service">
+          <div class="icon" aria-hidden="true">🧱</div>
+          <div>
+            <b>Small Building & Repairs</b>
+            <p class="tiny">Drywalling • Plastering • Tiling • Skimming textured walls</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section container">
+      <h2>Pricing</h2>
+      <div class="pricing">
+        <div class="price-card">
+          <div class="tiny">from</div>
+          <div class="price">R55/m²</div>
+          <b>Roof Waterproofing</b>
+          <p class="tiny">Tile or metal roofs. Includes wash, topcoat + roof guard.</p>
+        </div>
+        <div class="price-card">
+          <div class="tiny">from</div>
+          <div class="price">R45/m²</div>
+          <b>Interior Painting</b>
+          <p class="tiny">Walls & ceilings. Materials billed at cost + small handling fee.</p>
+        </div>
+        <div class="price-card">
+          <div class="tiny">free</div>
+          <div class="price">R0</div>
+          <b>Site Assessment</b>
+          <p class="tiny">We’ll visit, measure and send a written quote within 48 hours.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section container">
+      <h2>Recent Work</h2>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1508873696983-2dfd5898f375?q=80&w=800&auto=format&fit=crop" alt="Before/after roof waterproofing example"/>
+        <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?q=80&w=800&auto=format&fit=crop" alt="Painting project"/>
+        <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e?q=80&w=800&auto=format&fit=crop" alt="Tiling close‑up"/>
+        <img src="https://images.unsplash.com/photo-1597586124394-90dffe2c54f8?q=80&w=800&auto=format&fit=crop" alt="Drywall installation"/>
+        <img src="https://images.unsplash.com/photo-1581092160607-ee2353b88254?q=80&w=800&auto=format&fit=crop" alt="Tools"/>
+        <img src="https://images.unsplash.com/photo-1581578017426-2e2827f1b8f8?q=80&w=800&auto=format&fit=crop" alt="Finished roof"/>
+      </div>
+      <p class="tiny" style="margin-top:6px">Replace images with your own (Right‑click → Copy image address, or host locally).</p>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <div class="contact">
+        <div class="card">
+          <p><b>Phone:</b> <a href="tel:+27000000000">+27 00 000 0000</a></p>
+          <p><b>Email:</b> <a href="mailto:you@example.com">you@example.com</a></p>
+          <p><b>WhatsApp:</b> <a href="https://wa.me/27000000000" target="_blank" rel="noreferrer">Chat now</a></p>
+          <p><b>Hours:</b> Mon–Sat 07:00–18:00</p>
+          <p class="tiny">Serving: Gauteng & nearby areas</p>
+        </div>
+        <form class="card" action="mailto:you@example.com" method="post" enctype="text/plain">
+          <label class="tiny">Name</label>
+          <input name="Name" required placeholder="Your name" />
+          <div style="height:8px"></div>
+          <label class="tiny">Phone / Email</label>
+          <input name="Contact" required placeholder="Your phone or email" />
+          <div style="height:8px"></div>
+          <label class="tiny">Message</label>
+          <textarea name="Message" rows="4" placeholder="Tell us what you need…"></textarea>
+          <div style="height:12px"></div>
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+      </div>
+      <p class="tiny" style="margin-top:10px">Tip: Replace the mailto form later with a Google Form or Netlify form for better reliability.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <span>© <span id="year"></span> Your Business. All rights reserved.</span>
+      <span class="tiny">Built with ❤️ — fast, lightweight, mobile‑friendly.</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
